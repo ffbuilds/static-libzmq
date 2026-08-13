@@ -4,7 +4,7 @@
 # bump: libzmq after ./hashupdate Dockerfile LIBZMQ $LATEST
 # bump: libzmq link "NEWS" https://github.com/zeromq/libzmq/blob/master/NEWS
 ARG LIBZMQ_VERSION=4.3.5
-ARG LIBZMQ_URL="https://github.com/zeromq/libzmq/releases/download/v${LIBZMQ_VERSION}/zeromq-${LIBZMQ_VERSION}.tar.gz"
+ARG LIBZMQ_URL="https://github.com/zeromq/libzmq/releases/download/v$LIBZMQ_VERSION/zeromq-$LIBZMQ_VERSION.tar.gz"
 ARG LIBZMQ_SHA256=6653ef5910f17954861fe72332e68b03ca6e4d9c7160eb3a8de5a5a913bfab43
 
 # Must be specified
